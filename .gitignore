@@ -1,0 +1,33 @@
+# datasets
+
+data/
+dataset/
+datasets/
+
+*.npy
+*.mat
+*.npz
+*.h5
+
+# models
+
+*.pth
+*.pt
+*.ckpt
+*.bin
+
+# python cache
+
+__pycache__/
+*.pyc
+
+# IDE
+
+.idea/
+.vscode/
+
+# logs
+
+logs/
+runs/
+output/

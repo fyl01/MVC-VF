@@ -1,0 +1,235 @@
+./stl10.sh: 行 30: ho：未找到命令
+./stl10.sh: 行 30: cho：未找到命令
+./cifar10.sh：行 29: 3566602 已杀死               timeout 10h bash -c '
+
+seed=1
+
+while true
+do
+    echo "----------------------------------------"
+    echo "Running with seed = $seed at $(date)"
+    echo "----------------------------------------"
+
+    python VFMVC.py \
+        --dataset="Cifar10" \
+        --gpu=7 \
+        --we=0 \
+        --seed=$seed \
+        --main_epochs=3000 \
+        --interval_epoch=300 \
+        --batch_size=1000
+
+    seed=$((seed+1))
+done
+
+' >> $LOGFILE 2>&1
+./cifar10.sh：行 29: 3567217 已杀死               timeout 10h bash -c '
+
+seed=1
+
+while true
+do
+    echo "----------------------------------------"
+    echo "Running with seed = $seed at $(date)"
+    echo "----------------------------------------"
+
+    python VFMVC.py \
+        --dataset="Cifar10" \
+        --gpu=7 \
+        --we=0 \
+        --seed=$seed \
+        --main_epochs=3000 \
+        --interval_epoch=200 \
+        --batch_size=1000
+
+    seed=$((seed+1))
+done
+
+' >> $LOGFILE 2>&1
+./cifar10.sh：行 29: 3567760 已杀死               timeout 10h bash -c '
+
+seed=1
+
+while true
+do
+    echo "----------------------------------------"
+    echo "Running with seed = $seed at $(date)"
+    echo "----------------------------------------"
+
+    python VFMVC.py \
+        --dataset="Cifar10" \
+        --gpu=7 \
+        --we=0 \
+        --seed=$seed \
+        --main_epochs=3000 \
+        --interval_epoch=100 \
+        --batch_size=1000
+
+    seed=$((seed+1))
+done
+
+' >> $LOGFILE 2>&1
+./cifar10.sh: 行 30: cho：未找到命令
+./caltech5v.sh：行 29: 2177896 已杀死               timeout 5h bash -c '
+
+seed=1
+
+while true
+do
+    echo "----------------------------------------"
+    echo "Running with seed = $seed at $(date)"
+    echo "----------------------------------------"
+
+    python VFMVC.py \
+        --dataset="Caltech-5V" \
+        --gpu=1 \
+        --we=0 \
+        --seed=$seed \
+        --main_epochs=8000 \
+        --interval_epoch=300 \
+        --lr=0.0003
+
+    seed=$((seed+1))
+done
+
+' >> $LOGFILE 2>&1
+./noisywiki.sh：行 29: 1569546 已杀死               timeout 10h bash -c '
+
+seed=1
+
+while true
+do
+    echo "----------------------------------------"
+    echo "Running with seed = $seed at $(date)"
+    echo "----------------------------------------"
+
+    python VFMVC.py \
+        --dataset="NoisyWiki" \
+        --gpu=0 \
+        --we=1 \
+        --seed=$seed \
+        --main_epochs=6000 \
+        --interval_epoch=200 \
+        --lr=0.0005
+
+    seed=$((seed+1))
+done
+
+' >> $LOGFILE 2>&1
+./noisywiki.sh：行 29: 3518288 已杀死               timeout 3h bash -c '
+
+seed=1
+
+while true
+do
+    echo "----------------------------------------"
+    echo "Running with seed = $seed at $(date)"
+    echo "----------------------------------------"
+
+    python VFMVC.py \
+        --dataset="NoisyWiki" \
+        --gpu=0 \
+        --we=1 \
+        --seed=$seed \
+        --lr=0.0001 \
+        --interval_epoch=800 \
+        --main_epochs=8000
+
+    seed=$((seed+1))
+done
+
+' >> $LOGFILE 2>&1
+./noisywiki.sh: 行 31: 未预期的符号“done”附近有语法错误
+./noisywiki.sh: 行 31: `done'
+./noisywiki.sh：行 29: 2051541 已杀死               timeout 10h bash -c '
+
+seed=3401
+
+while true
+do
+    echo "----------------------------------------"
+    echo "Running with seed = $seed at $(date)"
+    echo "----------------------------------------"
+
+    python VFMVC.py \
+        --dataset="NoisyWiki" \
+        --gpu=0 \
+        --we=1 \
+        --seed=$seed \
+        --lr=0.0001 \
+        --inter_epoch=1000 \
+        --max_epochs=10000
+
+    seed=$((seed+1))
+done
+
+' >> $LOGFILE 2>&1
+./noisywiki.sh：行 29: 2505635 已杀死               timeout 10h bash -c '
+
+seed=1
+
+while true
+do
+    echo "----------------------------------------"
+    echo "Running with seed = $seed at $(date)"
+    echo "----------------------------------------"
+
+    python VFMVC.py \
+        --dataset="NoisyWiki" \
+        --gpu=0 \
+        --we=1 \
+        --seed=$seed \
+        --lr=0.0001 \
+        --interval_epoch=1000 \
+        --max_epochs=9000
+
+    seed=$((seed+1))
+done
+
+' >> $LOGFILE 2>&1
+./noisywiki.sh：行 29: 2284926 已杀死               timeout 10h bash -c '
+
+seed=3407
+
+while true
+do
+    echo "----------------------------------------"
+    echo "Running with seed = $seed at $(date)"
+    echo "----------------------------------------"
+
+    python VFMVC.py \
+        --dataset="NoisyWiki" \
+        --gpu=7 \
+        --we=1 \
+        --seed=$seed \
+        --lr=0.0001 \
+        --interval_epoch=300 \
+        --main_epochs=3000
+
+    seed=$((seed+1))
+done
+
+' >> $LOGFILE 2>&1
+./noisywiki.sh：行 29: 3872493 已杀死               timeout 10h bash -c '
+
+seed=43
+
+while true
+do
+    echo "----------------------------------------"
+    echo "Running with seed = $seed at $(date)"
+    echo "----------------------------------------"
+
+    python VFMVC.py \
+        --dataset="NoisyWiki" \
+        --gpu=7 \
+        --we=1 \
+        --seed=$seed \
+        --lr=0.0001 \
+        --interval_epoch=1500 \
+        --main_epochs=9000
+
+    seed=$((seed+1))
+done
+
+' >> $LOGFILE 2>&1
